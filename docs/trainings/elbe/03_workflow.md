@@ -20,7 +20,7 @@ nav_order: 3
 ```mermaid
 graph TD
     A["1. Data Ingestion<br>(In-situ Buoys, River Gauges, Satellite Rrs)"] --> B["2. Hydrodynamic Preprocessing<br>(SCHISM Mesh / Salinity Gradients)"]
-    B --> C["3. Biogeochemical Simulation<br>(Oxygen Respiration & Nutrient Flux)"]
+    B --> C["3. Biogeochemical Simulation<br>(Oxygen Respiration and Nutrient Flux)"]
     C --> D["4. FAIR D2KP Package Output<br>(Zenodo DOI 19919514 / pygeoapi Endpoint)"]
     
     style A fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#fff

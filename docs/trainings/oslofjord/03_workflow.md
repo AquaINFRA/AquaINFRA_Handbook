@@ -14,7 +14,7 @@ title: "Workflow"
 
 ```mermaid
 graph TD
-    A["1. Ingest River Gauges & FerryBox Data<br>(Glomma River Discharge & Kiel-Oslo Transects)"] --> B["2. Calculate Mass Fluxes<br>(Interpolate Continuous Chemical Loads)"]
+    A["1. Ingest River Gauges and FerryBox Data<br>(Glomma River Discharge and Kiel-Oslo Transects)"] --> B["2. Calculate Mass Fluxes<br>(Interpolate Continuous Chemical Loads)"]
     B --> C["3. Isolate Storm Event Windows<br>(Threshold Filter for Extreme Run-off)"]
     C --> D["4. Spatio-Temporal Plume Dispersion Maps<br>(Compare Baseline vs Post-Storm Conditions)"]
 

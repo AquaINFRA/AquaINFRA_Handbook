@@ -14,9 +14,9 @@ title: "Workflow"
 
 ```mermaid
 graph TD
-    A["1. Data Ingestion<br>(Sentinel-3 OLCI & FerryBox In-situ)"] --> B["2. Optical Classification<br>(Calculate OWT Probabilities)"]
+    A["1. Data Ingestion<br>(Sentinel-3 OLCI and FerryBox In-situ)"] --> B["2. Optical Classification<br>(Calculate OWT Probabilities)"]
     B --> C["3. Match-Up Validation<br>(Spatio-Temporal Alignment)"]
-    C --> D["4. Raster & Map Generation<br>(Dominant OWT Maps & POC Estimates)"]
+    C --> D["4. Raster and Map Generation<br>(Dominant OWT Maps and POC Estimates)"]
 
     style A fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#fff
     style B fill:#0f172a,stroke:#a3e635,stroke-width:2px,color:#fff

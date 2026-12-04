@@ -22,7 +22,7 @@ nav_order: 6
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'lineColor':'#3564ac','fontFamily':'Inter, system-ui, sans-serif','fontSize':'14px'}}}%%
 flowchart LR
-    M(["5. Merge &<br/>harmonise"]) --> N(["6. Harmonise names<br/>(FishBase)"])
+    M(["5. Merge and<br/>harmonise"]) --> N(["6. Harmonise names<br/>(FishBase)"])
     N --> O(["7. Extract predictors<br/>(WorldClim)"])
     O --> P(["8. Flag outliers<br/>(Specleaner)"])
     style M fill:#eaf1fc,stroke:#3564AC,color:#070608

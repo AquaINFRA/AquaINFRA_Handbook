@@ -74,7 +74,8 @@
         crossorigin="anonymous"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
-            mermaid.initialize({ startOnLoad: false, theme: 'default' });
+            // SVG labels: HTML labels are measured narrower than they render and get clipped
+            mermaid.initialize({ startOnLoad: false, theme: 'default', flowchart: { htmlLabels: false } });
             // Convert Jekyll/Kramdown blocks to Mermaid-compatible format
             document.querySelectorAll('code.language-mermaid').forEach((block) => {
                 const pre = block.parentElement;
