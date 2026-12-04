@@ -7,10 +7,12 @@ use_case: true
 ---
 
 <div class="chapter-intro">
-    <p>This is a draft version of the use case based on the AquaINFRA D5.2 Deliverable. Training materials and workflows will be added as they are developed.</p>
+    <p>Mediterranean rivers can lie dry for months, then flood within hours. This use case follows water from land and groundwater to the sea in two settings, the Tordera catchment in Catalonia and the Maltese Islands, and couples a river model with a sea model in the AquaINFRA VRE. Watch the full video below, then use the chapters as a quick reference.</p>
 </div>
 
-<p class="chapter-meta">Coming Soon</p>
+<div class="video-container">
+    <iframe src="https://www.youtube.com/embed/7P7VoYrgAyA" title="The Mediterranean: from land and groundwater to the sea" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 ## Chapters
 
@@ -23,9 +25,10 @@ use_case: true
             </tr>
         </thead>
         <tbody>
-            <tr><td><a href="./01_introduction"><strong>Introduction</strong></a></td><td>General characteristics of the study area.</td></tr>
-            <tr><td><a href="./02_research_questions"><strong>Research questions</strong></a></td><td>The main questions addressed by this use case.</td></tr>
-            <tr><td><a href="./03_workflow"><strong>Workflow</strong></a></td><td>Details on the data and analytical workflows.</td></tr>
+            <tr><td><a href="./01_introduction"><strong>Flash floods and dry rivers</strong></a></td><td>Storm Gloria, the land-sea gap, and the two study regions.</td></tr>
+            <tr><td><a href="./02_swat_river_model"><strong>SWAT in Galaxy: the river model</strong></a></td><td>The SWAT watershed model, its Galaxy workflow, and the effect of forest cover.</td></tr>
+            <tr><td><a href="./03_mitgcm_marine_model"><strong>MITgcm in Galaxy: the marine model</strong></a></td><td>The marine modelling system for temperature, salinity and currents.</td></tr>
+            <tr><td><a href="./04_one_framework"><strong>One framework from river to sea</strong></a></td><td>Coupling both models, reuse on the Vantaanjoki, and the published workflows.</td></tr>
         </tbody>
     </table>
 </div>

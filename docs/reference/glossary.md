@@ -31,6 +31,10 @@ Definitions of core terminology used across the AquaINFRA handbook, platform, an
                 <td><strong>Aqua Galaxy</strong></td>
                 <td>The AquaINFRA-tailored Galaxy server at <a href="https://aqua.usegalaxy.eu/" target="_blank" rel="noopener">aqua.usegalaxy.eu</a> providing no-code workflow processing and analytical tools.</td>
             </tr>
+            <tr id="b2share">
+                <td><strong>B2SHARE</strong></td>
+                <td>A EUDAT repository for publishing research data and software with persistent DOIs, used by AquaINFRA to publish the Mediterranean data model, toolbox and workflow.</td>
+            </tr>
             <tr id="d2kp">
                 <td><strong>D2KP</strong><br><small>Data-to-Knowledge Package</small></td>
                 <td>A FAIR digital package bundling datasets, workflows, source code, execution metadata, and sandbox links with a persistent Zenodo DOI. See <a href="../05_data_to_knowledge">D2KP Chapter</a>.</td>
@@ -181,6 +185,10 @@ Definitions of core terminology used across the AquaINFRA handbook, platform, an
                 <td><strong>Mann-Kendall Test</strong></td>
                 <td>A non-parametric statistical test for detecting monotonic trends in time-series data. It is rank-based and makes no assumption of normality, making it well-suited for environmental and hydrological datasets with seasonal variation or outliers.</td>
             </tr>
+            <tr id="mitgcm">
+                <td><strong>MITgcm</strong><br><small>MIT General Circulation Model</small></td>
+                <td>An open-source ocean model that simulates temperature, salinity and currents in three dimensions. In AquaINFRA it runs as a workflow in Aqua Galaxy and can take river model output as input.</td>
+            </tr>
             <tr id="optical-water-types">
                 <td><strong>Optical Water Types</strong><br><small>OWTs</small></td>
                 <td>A classification scheme that categorises natural water bodies based on their spectral reflectance properties (e.g. clear, turbid, CDOM-rich, algae-dominated).</td>
@@ -212,6 +220,10 @@ Definitions of core terminology used across the AquaINFRA handbook, platform, an
             <tr id="submarine-groundwater-discharge">
                 <td><strong>Submarine Groundwater Discharge</strong><br><small>SGD</small></td>
                 <td>The direct flow of subterranean groundwater from coastal land aquifers into marine or estuarine waters.</td>
+            </tr>
+            <tr id="swat">
+                <td><strong>Soil and Water Assessment Tool</strong><br><small>SWAT / SWAT+</small></td>
+                <td>A watershed model that simulates how rainfall, land cover and soils turn into river flow, sediment and nutrient loads. SWAT+ is its restructured current version.</td>
             </tr>
             <tr id="total-organic-carbon">
                 <td><strong>Total Organic Carbon</strong><br><small>TOC</small></td>

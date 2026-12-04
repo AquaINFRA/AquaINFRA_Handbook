@@ -41,5 +41,5 @@
   trainings:
     - title: "Tordera & Llobregat delta and Malta (Merged)"
       url: "/trainings/tordera-malta/"
-      description: "Collaborative case studies for the Doñana Delta, Mar Menor, and Malta."
-      status: "Planned"
+      description: "From land and groundwater to the sea in the Tordera catchment and the Maltese Islands, coupling a river model and a sea model in the AquaINFRA VRE."
+      status: "Active"
