@@ -11,7 +11,7 @@ use_case: true
 </div>
 
 <div class="video-container">
-    <iframe src="https://www.youtube.com/embed/cTYIwGt2Ac4" title="Vantaanjoki: from source to sea" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/xJ1wHBds0-A" title="Vantaanjoki: from source to sea" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 ## Chapters
