@@ -19,12 +19,10 @@ nav_order: 3
 
 ## How specleanr works
 
-<div class="use-case-card" style="margin-bottom: 2rem;">
-    <figure style="text-align: center; margin: 0;">
+<figure class="diagram">
       <img src="../../assets/images/pan-european-use-case/image47.png" alt="Specleanr methodology workflow">
-      <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Figure 1: The principle of ensemble outlier detection and removal of species records obtained from open-access data repositories (Basooma et al. 2025).</figcaption>
+      <figcaption>Figure 1: The principle of ensemble outlier detection and removal of species records obtained from open-access data repositories (Basooma et al. 2025).</figcaption>
     </figure>
-</div>
 
 <details class="knowledge-check">
     <summary>Check Your Understanding: Ensemble Voting Thresholds</summary>

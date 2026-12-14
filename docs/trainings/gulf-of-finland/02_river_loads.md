@@ -20,10 +20,9 @@ title: "From catchment to river loads"
 
 <figure class="diagram diagram--svg">
 <div class="figure-scroll">
-<svg viewBox="0 0 800 340" role="img" aria-labelledby="gof-title gof-desc">
+<svg font-family="Inter, system-ui, sans-serif" viewBox="0 0 800 340" role="img" aria-labelledby="gof-title gof-desc">
   <title id="gof-title">Source-to-sea observation chain, Vantaanjoki to the Gulf of Finland</title>
   <desc id="gof-desc">Three observation layers along one continuum: CORINE land-use data over the catchment, in-river sensors measuring discharge and water quality, and FerryBox transects sampling coastal gradients in the Gulf, with Earth observation covering the whole chain from above.</desc>
-
   <defs>
     <linearGradient id="gofRiver" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#34d399"/>
@@ -34,53 +33,45 @@ title: "From catchment to river loads"
       <stop offset="100%" stop-color="#075985"/>
     </linearGradient>
   </defs>
-
-  <text x="400" y="36" class="fig-title" text-anchor="middle">From catchment to coastal sea</text>
-
+  <rect class="fig-canvas" x="0" y="0" width="800" height="340" rx="14" fill="#0f172a"/>
+  <text x="400" y="36" class="fig-title" text-anchor="middle" fill="#f1f5f9" font-size="19" font-weight="700">From catchment to coastal sea</text>
   <!-- Catchment relief -->
   <path d="M0 196 Q 140 164 300 214 T 520 240 L 520 340 L 0 340 Z" fill="#334155"/>
   <path d="M0 220 Q 150 196 300 236 T 520 262 L 520 340 L 0 340 Z" fill="#1e293b"/>
-
   <!-- River corridor -->
   <path d="M 0 236 Q 150 220 280 250 T 520 278 L 520 296 Q 300 268 150 244 T 0 254 Z" fill="url(#gofRiver)"/>
-
   <!-- Coastal sea -->
   <path d="M 500 246 C 600 240 700 224 800 224 L 800 340 L 500 340 Z" fill="url(#gofSea)"/>
-
   <!-- Earth observation -->
   <g transform="translate(560, 92)">
     <rect x="-24" y="-12" width="48" height="24" rx="4" fill="#e2e8f0"/>
     <rect x="-64" y="-4" width="38" height="8" fill="#3b82f6"/>
     <rect x="26" y="-4" width="38" height="8" fill="#3b82f6"/>
     <circle cx="0" cy="0" r="5" fill="#f87171"/>
-    <text x="0" y="-26" class="fig-label" text-anchor="middle">Earth observation</text>
+    <text x="0" y="-26" class="fig-label" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="600">Earth observation</text>
     <path d="M -10 14 L -230 108" stroke="#f87171" stroke-width="2" stroke-dasharray="6 5" opacity="0.55"/>
     <path d="M 6 14 L 92 122" stroke="#f87171" stroke-width="2" stroke-dasharray="6 5" opacity="0.55"/>
   </g>
-
   <!-- Observation nodes -->
   <g transform="translate(120, 190)">
     <circle cx="0" cy="0" r="13" fill="#f59e0b" stroke="#0f172a" stroke-width="3"/>
-    <text x="0" y="-26" class="fig-label" text-anchor="middle">Catchment</text>
-    <text x="0" y="34" class="fig-sub" text-anchor="middle">CORINE land use</text>
+    <text x="0" y="-26" class="fig-label" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="600">Catchment</text>
+    <text x="0" y="34" class="fig-sub" text-anchor="middle" fill="#cbd5e1" font-size="13">CORINE land use</text>
   </g>
-
   <g transform="translate(330, 250)">
     <circle cx="0" cy="0" r="13" fill="#10b981" stroke="#0f172a" stroke-width="3"/>
-    <text x="0" y="-26" class="fig-label" text-anchor="middle">River sensors</text>
-    <text x="0" y="34" class="fig-sub" text-anchor="middle">Discharge &amp; quality</text>
+    <text x="0" y="-26" class="fig-label" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="600">River sensors</text>
+    <text x="0" y="34" class="fig-sub" text-anchor="middle" fill="#cbd5e1" font-size="13">Discharge &amp; quality</text>
   </g>
-
   <g transform="translate(662, 268)">
     <circle cx="0" cy="0" r="13" fill="#818cf8" stroke="#0f172a" stroke-width="3"/>
-    <text x="0" y="-26" class="fig-label" text-anchor="middle">FerryBox</text>
-    <text x="0" y="34" class="fig-sub" text-anchor="middle">Coastal gradients</text>
+    <text x="0" y="-26" class="fig-label" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="600">FerryBox</text>
+    <text x="0" y="34" class="fig-sub" text-anchor="middle" fill="#cbd5e1" font-size="13">Coastal gradients</text>
   </g>
-
   <!-- Transport direction -->
   <path d="M 150 316 L 690 316" stroke="#475569" stroke-width="2" stroke-dasharray="7 5"/>
   <polygon points="690,311 702,316 690,321" fill="#475569"/>
-  <text x="150" y="306" class="fig-note">Material transport, land to sea</text>
+  <text x="150" y="306" class="fig-note" fill="#94a3b8" font-size="13" font-style="italic">Material transport, land to sea</text>
 </svg>
 </div>
 <figcaption>Figure 1: The source-to-sea continuum connecting land use, riverine transport, and coastal observation.</figcaption>

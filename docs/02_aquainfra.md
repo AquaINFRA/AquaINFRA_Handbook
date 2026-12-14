@@ -8,11 +8,11 @@ title: "AquaINFRA"
 
 > [!NOTE]
 > **At a Glance**
-> - Project goals, consortium partners, and timeframe (2023–2026).
+> - Project goals, consortium partners, and timeframe (2023-2026).
 > - Three core components: [AIP]({{ relative_root }}reference/glossary#aip), [VRE]({{ relative_root }}reference/glossary#vre), and [D2KP]({{ relative_root }}reference/glossary#d2kp).
 > - Interoperability with EOSC and the Digital Twin of the Ocean (DTO).
 
-The **AquaINFRA project** (January 2023 – December 2026) develops a virtual environment equipped with [FAIR]({{ relative_root }}reference/glossary#fair) data and services for marine and freshwater research.
+The **AquaINFRA project** (January 2023 to December 2026) develops a virtual environment equipped with [FAIR]({{ relative_root }}reference/glossary#fair) data and services for marine and freshwater research.
 
 Our mission is to help scientists restore healthy oceans, seas, and inland waters by bridging isolated research infrastructures and administrative borders.
 

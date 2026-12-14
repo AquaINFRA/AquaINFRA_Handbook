@@ -34,20 +34,20 @@ The primary objective of this use case is to provide an open, FAIR, and reproduc
 
 <div class="flow-steps">
     <div class="flow-step flow-step--emerald">
-        <div class="flow-step__title">1. River input</div>
-        <div class="flow-step__body">High nitrogen and organic biomass load arrives from the upstream catchment.<span class="flow-step__note">Upstream Elbe catchment</span></div>
+        <div class="flow-step__title"><strong>1. River input</strong></div>
+        <div class="flow-step__body">High nitrogen and organic biomass load arrives from the upstream catchment.<div class="flow-step__note">Upstream Elbe catchment</div></div>
     </div>
     <div class="flow-step flow-step--amber">
-        <div class="flow-step__title">2. Deepened channel</div>
-        <div class="flow-step__body">Flow velocity drops and water depth increases in the navigation channel.<span class="flow-step__note">Hamburg port basin</span></div>
+        <div class="flow-step__title"><strong>2. Deepened channel</strong></div>
+        <div class="flow-step__body">Flow velocity drops and water depth increases in the navigation channel.<div class="flow-step__note">Hamburg port basin</div></div>
     </div>
     <div class="flow-step flow-step--rose">
-        <div class="flow-step__title">3. Respiration</div>
-        <div class="flow-step__body">Microbial decay of that organic load consumes the dissolved oxygen.<span class="flow-step__note">Bottom water layer</span></div>
+        <div class="flow-step__title"><strong>3. Respiration</strong></div>
+        <div class="flow-step__body">Microbial decay of that organic load consumes the dissolved oxygen.<div class="flow-step__note">Bottom water layer</div></div>
     </div>
     <div class="flow-step flow-step--rose flow-step--critical">
-        <div class="flow-step__title">4. Hypoxia</div>
-        <div class="flow-step__body">Oxygen falls below 3.0 mg/L and fish come under stress.<span class="flow-step__note">Summer crisis</span></div>
+        <div class="flow-step__title"><strong>4. Hypoxia</strong></div>
+        <div class="flow-step__body">Oxygen falls below 3.0 mg/L and fish come under stress.<div class="flow-step__note">Summer crisis</div></div>
     </div>
 </div>
 

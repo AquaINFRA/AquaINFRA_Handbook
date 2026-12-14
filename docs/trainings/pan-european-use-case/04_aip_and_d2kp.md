@@ -27,12 +27,10 @@ nav_order: 4
 
 ## Workflow overview
 
-<div class="use-case-card" style="margin-bottom: 2rem;">
-    <figure style="text-align: center; margin: 0;">
+<figure class="diagram">
       <img src="../../assets/images/pan-european-use-case/image48.png" alt="Workflow in the Galaxy Platform detailing the acquisition and merging of multiple data sources">
-      <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Figure 2: Workflow in the Galaxy Platform detailing the acquisition and merging of multiple data sources, the extraction of environmental predictors, and ensemble outlier detection and removal.</figcaption>
+      <figcaption>Figure 2: Workflow in the Galaxy Platform detailing the acquisition and merging of multiple data sources, the extraction of environmental predictors, and ensemble outlier detection and removal.</figcaption>
     </figure>
-</div>
 
 <details class="knowledge-check">
     <summary>Check Your Understanding: D2KP Architecture</summary>

@@ -695,6 +695,37 @@
     margin-top: 0.6rem;
 }
 
+/* Two images or two figures side by side; they stack on narrow screens.
+   aquainfra.eu does not load this file, so there they simply stack. */
+.figure-pair {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    margin: 1.25rem 0 2rem 0;
+}
+
+.figure-pair > img {
+    flex: 1;
+    min-width: 250px;
+}
+
+.figure-pair > .diagram {
+    flex: 1;
+    min-width: 300px;
+    margin: 0;
+}
+
+.diagram .figure-pair {
+    margin: 0;
+}
+
+/* Narrow first column in chapter and parameter tables */
+.col-narrow {
+    width: 30%;
+}
+
 /* =========================================
    Research Questions List Styling
    ========================================= */

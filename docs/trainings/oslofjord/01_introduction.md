@@ -22,7 +22,7 @@ title: "River meets fjord"
     <ol>
         <li><strong>Freshwater inflows:</strong> What is the extent and impact of freshwater inflows into the Oslofjord?</li>
         <li><strong>Long-term trends:</strong> Are there similar trends in the rivers over time as in the marine environment?</li>
-        <li><strong>Extreme events:</strong> Can the land–sea interactions during and following an extreme weather event, and the effects from riverine inputs and marine waters, be better understood and detected by the use of multiple sources of FAIR data and FAIR data infrastructures?</li>
+        <li><strong>Extreme events:</strong> Can the land-sea interactions during and following an extreme weather event, and the effects from riverine inputs and marine waters, be better understood and detected by the use of multiple sources of FAIR data and FAIR data infrastructures?</li>
     </ol>
 </div>
 

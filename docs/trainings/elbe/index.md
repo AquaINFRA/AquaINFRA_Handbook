@@ -18,7 +18,7 @@ use_case: true
     <table>
         <thead>
             <tr>
-                <th style="width: 32%;">Chapter</th>
+                <th class="col-narrow">Chapter</th>
                 <th>What it covers</th>
             </tr>
         </thead>

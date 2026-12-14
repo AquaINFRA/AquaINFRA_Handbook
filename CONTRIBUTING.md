@@ -66,6 +66,7 @@ Before opening the PR, verify:
 
 **Final smoke test**
 - [ ] `cd docs && bundle exec jekyll serve --livereload` builds without warnings.
+- [ ] `python3 tools/check_aquainfra.py` passes (rules for aquainfra.eu, see STYLEGUIDE.md section 12).
 - [ ] Walk the new training start-to-finish in the browser. Click every link.
 - [ ] Test mobile at 375px width (DevTools).
 

@@ -173,6 +173,30 @@ Variants: `.callout--info`, `.callout--warning`.
 
 ---
 
+## 12. Rendering on aquainfra.eu
+
+The main home of this handbook is [aquainfra.eu/training](https://aquainfra.eu/training). That site reads the Markdown files in `docs/` from the `main` branch and renders them with its **own** styles. It does not load our CSS, JavaScript or layouts. GitHub Pages is a preview. Write every page so that it reads correctly on aquainfra.eu, and never try to override the main site's look.
+
+What aquainfra.eu does with our files:
+
+- Converts the Markdown to HTML and keeps raw HTML as written.
+- Rewrites relative links and `{{ relative_root }}` to `/training/...`, and loads images from `raw.githubusercontent.com`.
+- Renders ```` ```mermaid ```` blocks.
+- Builds its own sidebar and Use Cases page from front matter and `docs/_data/use_cases.yml`. It does not show our previous/next buttons, glossary tooltips or use case map.
+
+Rules:
+
+- **Only these classes are styled there:** `video-container`, `table-wrapper`, `callout` (with `callout--tip` and `callout--important`), `badge`, and the homepage hero and step classes. Other classes, such as `chapter-intro`, `chapter-meta`, `diagram`, `figure-pair`, `flow-step` and `knowledge-check`, are allowed only because their content still reads correctly without styling. Check any new class on aquainfra.eu first.
+- **No inline `style="..."`.** The main site keeps inline styles, so they override its look. Add a class to `docs/assets/css/theme.css` instead.
+- **No blank lines inside a `<figure>` or `<svg>`.** A blank line ends the HTML block in Markdown, and on aquainfra.eu everything after it disappears from the figure.
+- **Inline SVG diagrams must carry their own colours.** Give every `<text>` its `fill`, `font-size` and `font-weight` as attributes, and start the drawing with a background `<rect class="fig-canvas">`. Our CSS still wins on GitHub Pages, so mobile sizes keep working there.
+- **Diagrams:** Mermaid, inline SVG written as above, or a PNG image all work on both sites.
+- **No Liquid** (`{% ... %}`) in chapter pages. `{{ relative_root }}` is the only Liquid output that aquainfra.eu understands.
+
+Run `python3 tools/check_aquainfra.py` from the repository root before you push. It checks these rules, together with the no em dashes, no emoji and no inline styles rules above.
+
+---
+
 ## When in doubt
 
 Read three existing chapters and match their voice. If something feels off, it usually is - trust the instinct and rewrite.

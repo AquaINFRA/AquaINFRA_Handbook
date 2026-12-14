@@ -179,7 +179,7 @@ Definitions of core terminology used across the AquaINFRA handbook, platform, an
             </tr>
             <tr id="hypoxia">
                 <td><strong>Hypoxia</strong></td>
-                <td>A low oxygen condition in aquatic environments (dissolved oxygen below 2–3 mg/L), impairing fish survival and benthic macro-invertebrate communities.</td>
+                <td>A low oxygen condition in aquatic environments (dissolved oxygen below 2-3 mg/L), impairing fish survival and benthic macro-invertebrate communities.</td>
             </tr>
             <tr id="land-sea-continuum">
                 <td><strong>Land-Sea Continuum</strong></td>

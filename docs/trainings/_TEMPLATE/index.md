@@ -19,7 +19,7 @@ use_case: true
 
 <div class="callout">
     <strong><span class="badge">VIDEO</span> Workshop recording</strong>
-    <ul style="list-style: none; padding: 0; margin: 0.5rem 0 0 0;">
+    <ul>
         <li><strong>Source:</strong> YouTube (AquaINFRA Channel)</li>
         <li><strong>Duration:</strong> ~XX minutes</li>
     </ul>
@@ -47,7 +47,7 @@ After completing this training the reader will be able to:
     <table>
         <thead>
             <tr>
-                <th style="width: 30%;">Chapter</th>
+                <th class="col-narrow">Chapter</th>
                 <th>Description</th>
             </tr>
         </thead>

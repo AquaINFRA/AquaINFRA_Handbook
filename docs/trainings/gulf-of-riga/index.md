@@ -22,13 +22,13 @@ use_case: true
     <table>
         <thead>
             <tr>
-                <th style="width: 32%;">Chapter</th>
+                <th class="col-narrow">Chapter</th>
                 <th>What it covers</th>
             </tr>
         </thead>
         <tbody>
             <tr><td><a href="./01_introduction"><strong>Introduction to the AquaINFRA Project</strong></a></td><td>Overview of the AquaINFRA project and goals.</td></tr>
-            <tr><td><a href="./02_case_study"><strong>The Research Story — Darkening of the Gulf of Riga</strong></a></td><td>The "water darkening" hypothesis and research question.</td></tr>
+            <tr><td><a href="./02_case_study"><strong>The Research Story: Darkening of the Gulf of Riga</strong></a></td><td>The "water darkening" hypothesis and research question.</td></tr>
             <tr><td><a href="./03_aip_and_d2kp"><strong>The Interaction Platform & D2K Packages</strong></a></td><td>Finding resources and the Data-to-Knowledge Package.</td></tr>
             <tr><td><a href="./04_aqua_galaxy_vre"><strong>Setting Up the Virtual Research Environment</strong></a></td><td>The Virtual Research Environment.</td></tr>
             <tr><td><a href="./05_importing_data"><strong>Importing Data into the VRE</strong></a></td><td>Importing point data and polygons into Galaxy.</td></tr>

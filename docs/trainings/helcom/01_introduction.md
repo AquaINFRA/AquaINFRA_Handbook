@@ -14,14 +14,14 @@ title: "Introduction"
 
 The Helsinki Commission (HELCOM) is an intergovernmental organization dedicated to protecting the marine environment of the Baltic Sea from all sources of pollution. A core challenge for HELCOM is assessing the effectiveness of measures aimed at reducing nutrient enrichment and eutrophication.
 
-<div class="use-case-card" style="margin-bottom: 2rem; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
-    <figure style="flex: 1; min-width: 300px; text-align: center; margin: 0;">
+<div class="figure-pair">
+    <figure class="diagram">
       <img src="../../assets/images/helcom/image17.png" alt="Illustration of source-to-sea system" >
-      <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Figure 1a: Source-to-sea system for pollution data management.</figcaption>
+      <figcaption>Figure 1a: Source-to-sea system for pollution data management.</figcaption>
     </figure>
-    <figure style="flex: 1; min-width: 300px; text-align: center; margin: 0;">
+    <figure class="diagram">
       <img src="../../assets/images/helcom/image18.png" alt="Map of Baltic Sea catchment" >
-      <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Figure 1b: Map of Baltic Sea catchment colour coded to HELCOM PLC sub-basins.</figcaption>
+      <figcaption>Figure 1b: Map of Baltic Sea catchment colour coded to HELCOM PLC sub-basins.</figcaption>
     </figure>
 </div>
 
@@ -29,10 +29,9 @@ To achieve this, the AquaINFRA project applies the **DAPSIM** framework (Drivers
 
 <figure class="diagram diagram--svg diagram--svg--w620">
 <div class="figure-scroll">
-<svg viewBox="0 0 620 640" role="img" aria-labelledby="hel-title hel-desc">
+<svg font-family="Inter, system-ui, sans-serif" viewBox="0 0 620 640" role="img" aria-labelledby="hel-title hel-desc">
   <title id="hel-title">The DAPSIM cycle applied to the Baltic Sea</title>
   <desc id="hel-desc">Six linked stages run clockwise around the HELCOM Baltic Sea core: Drivers (societal demand), Activities (human uses), Pressures (loads and disturbance), States (ecosystem condition), Impacts (ecosystem services), and Measures (policy response), which feed back into the drivers.</desc>
-
   <defs>
     <marker id="helArrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
@@ -44,9 +43,8 @@ To achieve this, the AquaINFRA project applies the **DAPSIM** framework (Drivers
     <linearGradient id="helI" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e40af"/></linearGradient>
     <linearGradient id="helM" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#5b21b6"/></linearGradient>
   </defs>
-
-  <text x="310" y="36" class="fig-title" text-anchor="middle">The DAPSIM cycle in the Baltic Sea</text>
-
+  <rect class="fig-canvas" x="0" y="0" width="620" height="640" rx="14" fill="#0f172a"/>
+  <text x="310" y="36" class="fig-title" text-anchor="middle" fill="#f1f5f9" font-size="19" font-weight="700">The DAPSIM cycle in the Baltic Sea</text>
   <g transform="translate(310, 340)">
     <!-- Segments -->
     <path d="M 0 -95 L 0 -220 A 220 220 0 0 1 190.5 -110 L 82.2 -47.5 A 95 95 0 0 0 0 -95 Z" fill="url(#helD)" stroke="#0f172a" stroke-width="3"/>
@@ -55,31 +53,23 @@ To achieve this, the AquaINFRA project applies the **DAPSIM** framework (Drivers
     <path d="M 0 220 A 220 220 0 0 1 -190.5 110 L -82.2 47.5 A 95 95 0 0 0 0 95 Z" fill="url(#helS)" stroke="#0f172a" stroke-width="3"/>
     <path d="M -190.5 110 A 220 220 0 0 1 -190.5 -110 L -82.2 -47.5 A 95 95 0 0 0 -82.2 47.5 Z" fill="url(#helI)" stroke="#0f172a" stroke-width="3"/>
     <path d="M -190.5 -110 A 220 220 0 0 1 0 -220 L 0 -95 A 95 95 0 0 0 -82.2 -47.5 Z" fill="url(#helM)" stroke="#0f172a" stroke-width="3"/>
-
     <!-- Core -->
     <circle cx="0" cy="0" r="80" fill="#1e293b" stroke="#334155" stroke-width="4"/>
-    <text x="0" y="-6" class="fig-title" text-anchor="middle">HELCOM</text>
-    <text x="0" y="18" class="fig-sub" text-anchor="middle">Baltic Sea</text>
-
+    <text x="0" y="-6" class="fig-title" text-anchor="middle" fill="#f1f5f9" font-size="19" font-weight="700">HELCOM</text>
+    <text x="0" y="18" class="fig-sub" text-anchor="middle" fill="#cbd5e1" font-size="13">Baltic Sea</text>
     <!-- Segment labels, horizontal for legibility -->
-    <text x="79" y="-141" class="fig-label" text-anchor="middle">Drivers</text>
-    <text x="79" y="-121" class="fig-sub" text-anchor="middle">societal demand</text>
-
-    <text x="157" y="-6" class="fig-label" text-anchor="middle">Activities</text>
-    <text x="157" y="14" class="fig-sub" text-anchor="middle">human uses</text>
-
-    <text x="79" y="129" class="fig-label" text-anchor="middle">Pressures</text>
-    <text x="79" y="149" class="fig-sub" text-anchor="middle">loads &amp; disturbance</text>
-
-    <text x="-79" y="129" class="fig-label" text-anchor="middle">States</text>
-    <text x="-79" y="149" class="fig-sub" text-anchor="middle">ecosystem condition</text>
-
-    <text x="-157" y="-6" class="fig-label" text-anchor="middle">Impacts</text>
-    <text x="-157" y="14" class="fig-sub" text-anchor="middle">ecosystem services</text>
-
-    <text x="-79" y="-141" class="fig-label" text-anchor="middle">Measures</text>
-    <text x="-79" y="-121" class="fig-sub" text-anchor="middle">policy response</text>
-
+    <text x="79" y="-141" class="fig-label" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="600">Drivers</text>
+    <text x="79" y="-121" class="fig-sub" text-anchor="middle" fill="#cbd5e1" font-size="13">societal demand</text>
+    <text x="157" y="-6" class="fig-label" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="600">Activities</text>
+    <text x="157" y="14" class="fig-sub" text-anchor="middle" fill="#cbd5e1" font-size="13">human uses</text>
+    <text x="79" y="129" class="fig-label" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="600">Pressures</text>
+    <text x="79" y="149" class="fig-sub" text-anchor="middle" fill="#cbd5e1" font-size="13">loads &amp; disturbance</text>
+    <text x="-79" y="129" class="fig-label" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="600">States</text>
+    <text x="-79" y="149" class="fig-sub" text-anchor="middle" fill="#cbd5e1" font-size="13">ecosystem condition</text>
+    <text x="-157" y="-6" class="fig-label" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="600">Impacts</text>
+    <text x="-157" y="14" class="fig-sub" text-anchor="middle" fill="#cbd5e1" font-size="13">ecosystem services</text>
+    <text x="-79" y="-141" class="fig-label" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="600">Measures</text>
+    <text x="-79" y="-121" class="fig-sub" text-anchor="middle" fill="#cbd5e1" font-size="13">policy response</text>
     <!-- Cycle direction -->
     <path d="M 44 -246 A 250 250 0 0 1 216 -124" fill="none" stroke="#64748b" stroke-width="3" marker-end="url(#helArrow)" stroke-dasharray="6 5"/>
     <path d="M 240 -42 A 250 250 0 0 1 240 42" fill="none" stroke="#64748b" stroke-width="3" marker-end="url(#helArrow)" stroke-dasharray="6 5"/>

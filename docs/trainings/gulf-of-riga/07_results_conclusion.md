@@ -26,12 +26,10 @@ title: Analyzing Results & Conclusions
 
 To identify the potential effect of measures planned in the Latvian part of the Daugava catchment, an assessment was conducted on the availability of data required to estimate potential environmental, social, and economic effects. 
 
-<div class="use-case-card" style="margin-bottom: 2rem;">
-    <figure style="text-align: center; margin: 0;">
+<figure class="diagram">
       <img src="../../assets/images/gulf-of-riga/image53.png" alt="Availability of data required for the assessment of effectiveness of measures">
-      <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Figure 4: Availability of data required for the assessment of effectiveness of measures to reduce nutrient input to the Baltic Sea and their sufficiency to achieve BSAP goals in the RBMP for the Latvian part of the Daugava River.</figcaption>
+      <figcaption>Figure 4: Availability of data required for the assessment of effectiveness of measures to reduce nutrient input to the Baltic Sea and their sufficiency to achieve BSAP goals in the RBMP for the Latvian part of the Daugava River.</figcaption>
     </figure>
-</div>
 
 ## What's next
 
