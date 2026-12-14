@@ -9,7 +9,7 @@ title: "Running the workflow and reading the results"
 <p class="chapter-meta">Chapter 3 of 4</p>
 
 <div class="chapter-intro">
-    <p>Simon Ozkan (NIVA) runs the workflow in the AquaINFRA VRE and explains every result: the extracted river and FerryBox tables, the <a href="../../reference/glossary#hovmoller-plot">tile plot</a> of chlorophyll along the ship's route through the year, with an optional marked date such as an extreme weather event, a scatter plot of two FerryBox parameters, the map of the assessment area, and a scatter plot that compares FerryBox and river measurements.</p>
+    <p>Simon Ozkan (NIVA) runs the workflow in the AquaINFRA VRE and explains every result: the extracted river and FerryBox tables, the <a href="../../reference/glossary#hovmoller-plot">tile plot</a> of chlorophyll along the ship's route from June 2023 to January 2024, with an optional marked date such as an extreme weather event, a scatter plot of two FerryBox parameters, the map of the assessment area, and a scatter plot that compares FerryBox and river measurements.</p>
 </div>
 
 <div class="video-container">

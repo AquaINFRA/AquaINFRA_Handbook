@@ -20,9 +20,9 @@ title: "River meets fjord"
 
 <div class="question-list">
     <ol>
-        <li><strong>Storm transport:</strong> How do extreme weather events, such as heavy rainfall and storms, influence the transport of suspended sediments and dissolved organic matter from the Glomma River into the Oslofjord?</li>
-        <li><strong>Coastal footprint:</strong> How far into the coastal zone do the effects of these extreme river discharges reach, and how long does the marine environment take to recover?</li>
-        <li><strong>Long-term trends:</strong> Can FerryBox data be used alongside river flux calculations for robust, long-term trend analyses of coastal water quality?</li>
+        <li><strong>Freshwater inflows:</strong> What is the extent and impact of freshwater inflows into the Oslofjord?</li>
+        <li><strong>Long-term trends:</strong> Are there similar trends in the rivers over time as in the marine environment?</li>
+        <li><strong>Extreme events:</strong> Can the land–sea interactions during and following an extreme weather event, and the effects from riverine inputs and marine waters, be better understood and detected by the use of multiple sources of FAIR data and FAIR data infrastructures?</li>
     </ol>
 </div>
 

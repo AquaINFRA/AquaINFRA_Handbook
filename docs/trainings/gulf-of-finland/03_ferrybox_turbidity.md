@@ -19,17 +19,24 @@ title: "FerryBox and turbidity in the coastal sea"
 ## Result
 
 <figure class="diagram">
-    <a href="../../assets/images/gulf-of-finland/image15.png">
-        <img src="../../assets/images/gulf-of-finland/image15.png" alt="Map of the FerryBox aggregation areas along the ship route and the automated river stations near the Vantaanjoki mouth">
+    <a href="../../assets/images/gulf-of-finland/image14.png">
+        <img src="../../assets/images/gulf-of-finland/image14.png" alt="Turbidity map of the coastal sea off the Vantaanjoki mouth, with three green dots marking the sites from the coast to offshore">
     </a>
-    <figcaption>Figure 1: The three FerryBox aggregation areas along the ship route, from the coast to offshore, and the automated river stations.</figcaption>
+    <figcaption>Figure 1: The three sites, from the coast to offshore (green dots), on a turbidity map of the coastal sea off the Vantaanjoki mouth.</figcaption>
+</figure>
+
+<figure class="diagram">
+    <a href="../../assets/images/gulf-of-finland/image15.png">
+        <img src="../../assets/images/gulf-of-finland/image15.png" alt="Time series of FerryBox turbidity at shore, middle and offshore sites plotted against Vantaanjoki river discharge in 2024">
+    </a>
+    <figcaption>Figure 2: FerryBox turbidity at the shore, middle and offshore sites against river discharge, 2024.</figcaption>
 </figure>
 
 <figure class="diagram">
     <a href="../../assets/images/gulf-of-finland/image16.png">
         <img src="../../assets/images/gulf-of-finland/image16.png" alt="Time series of satellite turbidity at shore, middle and offshore sites plotted against Vantaanjoki river discharge from late 2023 to early 2025">
     </a>
-    <figcaption>Figure 2: Satellite turbidity at the shore, middle and offshore sites against river discharge. Peaks follow spring snowmelt and autumn high flow, strongest near the coast.</figcaption>
+    <figcaption>Figure 3: Satellite turbidity at the shore, middle and offshore sites against river discharge. Peaks follow spring snowmelt and autumn high flow, strongest near the coast.</figcaption>
 </figure>
 
 <div class="callout">
