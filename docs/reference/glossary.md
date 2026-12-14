@@ -173,6 +173,10 @@ Definitions of core terminology used across the AquaINFRA handbook, platform, an
                 <td><strong>HELCOM</strong><br><small>Helsinki Commission</small></td>
                 <td>The Baltic Marine Environment Protection Commission, an intergovernmental organisation working to protect the marine environment of the Baltic Sea.</td>
             </tr>
+            <tr id="hovmoller-plot">
+                <td><strong>Hovmöller Plot</strong><br><small>Tile plot</small></td>
+                <td>A chart with time on one axis and position (for example latitude along a ship route) on the other, where the colour of each tile shows the measured value. It shows how a parameter changes in space and time at once.</td>
+            </tr>
             <tr id="hypoxia">
                 <td><strong>Hypoxia</strong></td>
                 <td>A low oxygen condition in aquatic environments (dissolved oxygen below 2–3 mg/L), impairing fish survival and benthic macro-invertebrate communities.</td>

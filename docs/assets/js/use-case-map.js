@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', function () {
             title: 'Oslofjord & Glomma River',
             region: 'North Sea',
             coords: [59.50, 10.60],
-            desc: 'Tracks Glomma river nutrient discharge and coastal FerryBox transects during extreme storm events.',
+            desc: 'Links Glomma river sensor data with FerryBox measurements between Oslo and Kiel to study land-sea interactions.',
             url: './trainings/oslofjord/'
         },
         {
