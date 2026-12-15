@@ -6,7 +6,7 @@ This repository provides the high-performance, mobile-responsive source code for
 
 ## Live Handbook
 Access the interactive training modules here:  
-**[smatmir.github.io/AquaINFRA_Handbook](https://smatmir.github.io/AquaINFRA_Handbook/)**
+**https://aquainfra.github.io/AquaINFRA_Handbook/**
 
 ## Project Scope
 The handbook covers the full research lifecycle within the project:
