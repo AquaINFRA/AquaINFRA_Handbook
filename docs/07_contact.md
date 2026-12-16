@@ -40,6 +40,4 @@ Get in touch with the AquaINFRA training development team for technical inquirie
     </table>
 </div>
 
-## Contributors
 
-- **Mehrad Moradipour**, Developer: training concept, design and production (Hochschule Bochum) · [GitHub](https://github.com/MehradMoradipour)
