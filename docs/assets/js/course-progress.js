@@ -137,26 +137,6 @@ document.addEventListener('DOMContentLoaded', function () {
                 }
             });
 
-            const percent = Math.round((completedCount / totalChapters) * 100);
-
-            // Create progress banner
-            const progressBanner = document.createElement('div');
-            progressBanner.className = 'course-overview-progress';
-            progressBanner.innerHTML = `
-                <div class="progress-header">
-                    <span class="progress-title"><strong>Course Progress</strong></span>
-                    <span class="progress-percent">${completedCount} of ${totalChapters} chapters completed (${percent}%)</span>
-                </div>
-                <div class="progress-bar-bg">
-                    <div class="progress-bar-fill" style="width: ${percent}%;"></div>
-                </div>
-            `;
-
-            // Insert below table wrapper
-            const parentContainer = tableWrapper.closest('.table-wrapper');
-            if (parentContainer) {
-                parentContainer.parentNode.insertBefore(progressBanner, parentContainer.nextSibling);
-            }
         }
     }
 });
