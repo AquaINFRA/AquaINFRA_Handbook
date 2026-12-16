@@ -9,11 +9,6 @@ hero_title: "Contact & Support"
 
 Get in touch with the AquaINFRA training development team for technical inquiries, platform support, or feedback.
 
-> [!NOTE]
-> For platform status and service announcements, visit the official [AquaINFRA Portal](https://aquainfra.eu).
-
----
-
 ## Contact Directory
 
 <div class="table-wrapper">
