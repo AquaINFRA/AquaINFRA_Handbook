@@ -28,12 +28,12 @@ Get in touch with the AquaINFRA training development team for technical inquirie
         <tbody>
             <tr>
                 <td><strong>Sadra Matmir</strong></td>
-                <td>Training Development Lead (Hochschule Bochum)</td>
+                <td>Concept Designer (Hochschule Bochum)</td>
                 <td><a href="https://www.hochschule-bochum.de/fbg/team-und-labore/matmir/" target="_blank" rel="noopener">Profile</a></td>
             </tr>
             <tr>
                 <td><strong>Prof. Carsten Keßler</strong></td>
-                <td>Project Principal Investigator (Hochschule Bochum)</td>
+                <td>Project Lead (Hochschule Bochum)</td>
                 <td><a href="https://www.hochschule-bochum.de/fbg/team-und-labore/kessler/" target="_blank" rel="noopener">Profile</a></td>
             </tr>
         </tbody>
