@@ -1,6 +1,6 @@
 # AquaINFRA Training Handbook
 
-![AquaINFRA](https://img.shields.io/badge/Project-AquaINFRA-blue) ![Status](https://img.shields.io/badge/Status-Active-success) ![Jekyll](https://img.shields.io/badge/Built%20with-Jekyll-orange)
+![AquaINFRA](https://img.shields.io/badge/Project-AquaINFRA-blue) ![Status](https://img.shields.io/badge/Status-Active-success) ![Jekyll](https://img.shields.io/badge/Built%20with-Jekyll-orange) ![https://doi.org/10.5281/zenodo.25283861](https://zenodo.org/badge/DOI/10.5281/zenodo.25283861.svg)
 
 This repository provides the high-performance, mobile-responsive source code for the **AquaINFRA Training Handbook**. It is designed as a guided portal for researchers navigating the AquaINFRA ecosystem.
 
