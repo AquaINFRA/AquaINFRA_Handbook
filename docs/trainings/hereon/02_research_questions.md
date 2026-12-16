@@ -1,7 +1,7 @@
 ---
 layout: chapter
 nav_order: 2
-parent: "HEREON"
+parent: "HEREON Optical Water Classification Tool"
 title: "Research questions"
 ---
 # Research questions
