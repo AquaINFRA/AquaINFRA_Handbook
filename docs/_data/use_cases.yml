@@ -16,7 +16,7 @@
 
 - region: "North Sea"
   trainings:
-    - title: "HEREON"
+    - title: "HEREON Optical Water Classification Tool"
       url: "/trainings/hereon/"
       description: "Cosine modelling and web service in the German Bight."
       status: "Planned"
