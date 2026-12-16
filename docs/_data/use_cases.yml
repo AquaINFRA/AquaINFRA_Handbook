@@ -11,8 +11,8 @@
       status: "Active"
     - title: "HELCOM"
       url: "/trainings/helcom/"
-      description: "Upcoming case study by HELCOM."
-      status: "Planned"
+      description: "From nutrient input data to measures in the Baltic Sea: HELCOM's nutrient input workflow, the HEAT eutrophication assessment and the data needed to judge measures."
+      status: "Active"
 
 - region: "North Sea"
   trainings:

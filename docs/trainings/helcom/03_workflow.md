@@ -6,7 +6,13 @@ title: "Workflow"
 ---
 # Workflow
 
-<p class="chapter-meta">Chapter 3 of 3</p>
+<p class="chapter-meta">Chapter 3 of 4</p>
+
+**Video, Part 5:** From nutrient data to status: the HELCOM workflows
+
+<div class="video-container">
+    <iframe src="https://www.youtube.com/embed/xkJecPAexHg" title="From nutrient data to status: the HELCOM workflows" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 <div class="chapter-intro">
     <p>A breakdown of the analytical pipelines and data integration steps used to assess the effectiveness of measures in the Baltic Sea.</p>

@@ -6,7 +6,19 @@ title: "Introduction"
 ---
 # Introduction
 
-<p class="chapter-meta">Chapter 1 of 3</p>
+<p class="chapter-meta">Chapter 1 of 4</p>
+
+**Video, Part 1:** Source to sea: HELCOM and the Baltic Sea use case
+
+<div class="video-container">
+    <iframe src="https://www.youtube.com/embed/bm0-r9LCZgI" title="Source to sea: HELCOM and the Baltic Sea use case" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+**Video, Part 2:** Too many nutrients: eutrophication in the Baltic Sea
+
+<div class="video-container">
+    <iframe src="https://www.youtube.com/embed/FQePeIEp7a0" title="Too many nutrients: eutrophication in the Baltic Sea" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 <div class="chapter-intro">
     <p>Exploring how AquaINFRA supports HELCOM's "Source-to-Sea" approach by integrating DAPSIM components for the Baltic Sea.</p>

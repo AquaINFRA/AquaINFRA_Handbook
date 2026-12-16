@@ -7,10 +7,12 @@ use_case: true
 ---
 
 <div class="chapter-intro">
-    <p>This is a draft version of the use case based on the AquaINFRA D5.2 Deliverable. Training materials and workflows will be added as they are developed.</p>
+    <p>The Baltic Sea receives too many nutrients from the land around it. In this use case, HELCOM shows how nutrient input data from all Baltic Sea countries, the HELCOM Eutrophication Assessment Tool (HEAT) and data on measures come together in AquaINFRA workflows. Watch the full video below, or the seven short parts in the <a href="https://www.youtube.com/playlist?list=PLP4GBSLilA1Y">YouTube playlist</a>, then use the chapters as a quick reference.</p>
 </div>
 
-<p class="chapter-meta">Coming Soon</p>
+<div class="video-container">
+    <iframe src="https://www.youtube.com/embed/wQpTFM5QFrI" title="The Baltic Sea: from nutrient data to measures, the full AquaINFRA use case" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 ## Chapters
 
@@ -23,9 +25,10 @@ use_case: true
             </tr>
         </thead>
         <tbody>
-            <tr><td><a href="./01_introduction"><strong>Introduction</strong></a></td><td>General characteristics of the study area.</td></tr>
-            <tr><td><a href="./02_research_questions"><strong>Research questions</strong></a></td><td>The main questions addressed by this use case.</td></tr>
-            <tr><td><a href="./03_workflow"><strong>Workflow</strong></a></td><td>Details on the data and analytical workflows.</td></tr>
+            <tr><td><a href="./01_introduction"><strong>Introduction</strong></a></td><td>HELCOM, the source-to-sea approach and why the Baltic Sea has too many nutrients.</td></tr>
+            <tr><td><a href="./02_heat_and_bsap"><strong>HEAT and the Baltic Sea Action Plan</strong></a></td><td>How eutrophication is assessed, and the regional targets and actions.</td></tr>
+            <tr><td><a href="./03_workflow"><strong>Workflow</strong></a></td><td>The nutrient input and HEAT workflows in AquaINFRA.</td></tr>
+            <tr><td><a href="./04_measures"><strong>Measures and their effectiveness</strong></a></td><td>Where measures work best, the data they need, and the research questions.</td></tr>
         </tbody>
     </table>
 </div>
