@@ -1,7 +1,7 @@
 ---
 layout: course_index
-title: "HEREON"
-hero_title: "HEREON"
+title: "HEREON Optical Water Classification Tool"
+hero_title: "HEREON Optical Water Classification Tool"
 region: "North Sea"
 use_case: true
 ---
