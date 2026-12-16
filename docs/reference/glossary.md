@@ -7,9 +7,6 @@ title: "Glossary"
 
 Definitions of core terminology used across the AquaINFRA handbook, platform, and training modules.
 
-> [!NOTE]
-> Terminology definitions include anchor links (e.g. `../reference/glossary#d2kp`) that enable hover tooltips across all handbook chapters.
-
 ---
 
 ## Core Infrastructure & Services
