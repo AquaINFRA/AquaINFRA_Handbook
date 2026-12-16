@@ -1,7 +1,7 @@
 ---
 layout: chapter
 nav_order: 1
-parent: "HEREON"
+parent: "HEREON Optical Water Classification Tool"
 title: "Introduction"
 ---
 # Introduction
