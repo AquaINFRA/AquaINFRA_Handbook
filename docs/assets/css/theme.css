@@ -388,7 +388,7 @@
 
 
 .hero-section h1.hero-title::before {
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.22));
+    display: none;
 }
 .hero-wave {
     height: 30px;
