@@ -53,15 +53,9 @@ title: Home
         <div class="step-links">
             <a href="{{ relative_root }}03_aip" class="step-link"> DDAS and AIP in Handbook →</a>
             <a href="https://aquainfra.dev.52north.org/" target="_blank" class="step-link">AIP Homepage →</a>
-        </div>
-    </div>
-</div>
-
-<!-- STEP 4 -->
-
-<div class="path-step">
-    <div class="step-marker">4</div>
-    <div class="step-content">
+            
+       </div>
+       
         <h2 class="step-title">Virtual Research Environment (VRE)</h2>
         <p class="step-desc">Run your analyses in the Virtual Research Environment, with no local setup required.</p>
         <div class="step-links">
@@ -74,7 +68,7 @@ title: Home
 <!-- STEP 5 -->
 
 <div class="path-step">
-    <div class="step-marker">5</div>
+    <div class="step-marker">4</div>
     <div class="step-content">
         <h2 class="step-title">Data to Knowledge Package (D2KP)</h2>
         <p class="step-desc">Converting raw environmental data into actionable knowledge indicators.</p>
@@ -87,7 +81,7 @@ title: Home
 <!-- STEP 6 -->
 
 <div class="path-step">
-    <div class="step-marker">6</div>
+    <div class="step-marker">5</div>
     <div class="step-content">
         <h2 class="step-title">Applied Use Case Training</h2>
         <p class="step-desc">Work through specific training modules with dedicated code, data, and video resources.</p>
