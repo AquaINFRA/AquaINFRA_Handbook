@@ -48,7 +48,7 @@ title: Home
 <div class="path-step">
     <div class="step-marker">3</div>
     <div class="step-content">
-        <h2 class="step-title">Data Discovery & Interaction (DDAS and AIP)</h2>
+        <h2 class="step-title">Data Discovery & Interaction Platform (DDAS and AIP)</h2>
         <p class="step-desc">Discover how the Data Discovery & Access Service (DDAS) and AquaINFRA Interaction Platform (AIP) connect and expose datasets.</p>
         <div class="step-links">
             <a href="{{ relative_root }}03_aip" class="step-link"> DDAS and AIP in Handbook →</a>
