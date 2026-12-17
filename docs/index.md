@@ -56,7 +56,7 @@ title: Home
             
        </div>
        
-    <h2 class="step-title" style="margin-top: 2rem;">Virtual Research Environment (VRE)</h2>        <p class="step-desc">Run your analyses in the Virtual Research Environment, with no local setup required.</p>
+    <h2 class="step-title" style="margin-top: 1.5rem;">Virtual Research Environment (VRE)</h2>        <p class="step-desc">Run your analyses in the Virtual Research Environment, with no local setup required.</p>
         <div class="step-links">
             <a href="{{ relative_root }}04_aquainfra_vre" class="step-link"> VRE in Handbook →</a>
             <a href="https://aqua.usegalaxy.eu/" target="_blank" class="step-link">AquaINFRA VRE →</a>
