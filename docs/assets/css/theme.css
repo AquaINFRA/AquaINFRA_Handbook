@@ -45,7 +45,7 @@
     height: 38px;
     background: var(--aqua-blue);
     color: white;
-    border-radius: 50%;
+    border-radius: 8px;
     display: flex;
     align-items: center;
     justify-content: center;
