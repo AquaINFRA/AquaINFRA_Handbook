@@ -28,7 +28,7 @@
 .path-step::before {
     content: '';
     position: absolute;
-    left: 25px;
+    left: 18px;
     top: 50px;
     bottom: -50px;
     width: 2px;
