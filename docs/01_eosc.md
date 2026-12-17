@@ -26,6 +26,13 @@ This overview breaks down the core concepts and mechanics of the EOSC initiative
     <iframe src="https://www.youtube.com/embed/67mirPt-FhY?si=_7O6aVIqHEyQ0SW7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
+### EOSC Today: Symposium 2026
+
+The EOSC Federation entered production in 2026. This short recap from the EOSC Symposium in Florence shows where the initiative stands now.
+
+<div class="video-container">
+    <iframe src="https://www.youtube.com/embed/dVnLrR8t0Co" title="EOSC Symposium 2026" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 ---
 
 ## Why EOSC Matters for AquaINFRA
