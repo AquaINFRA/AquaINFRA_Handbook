@@ -21,7 +21,7 @@
 .path-step {
     display: flex;
     gap: 2rem;
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
     position: relative;
 }
 
@@ -30,7 +30,7 @@
     position: absolute;
     left: 18px;
     top: 50px;
-    bottom: -50px;
+    bottom: -32px;
     width: 2px;
     background: var(--aqua-blue-light);
     z-index: 0;
@@ -368,7 +368,7 @@
     border-radius: 8px;
     text-align: center;
     color: white;
-    margin-bottom: 48px;
+    margin-bottom: 32px;
 }
 
 .hero-title {
