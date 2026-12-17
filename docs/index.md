@@ -4,6 +4,7 @@ title: Home
 ---
 <div class="hero-section">
     <h1 class="hero-title">AquaINFRA Handbook</h1>
+        <div class="hero-wave" aria-hidden="true"></div>
     <p class="hero-subtitle">
         A video-based training resource that helps you understand and apply AquaINFRA services and tools through guided demonstrations. It introduces the AquaINFRA infrastructure and its core components, and shows how they fit into the broader digital research ecosystem. Applied use cases then walk you through how aquatic research communities manage and reuse data in line with FAIR principles and the European Open Science Cloud (EOSC).
     </p>
