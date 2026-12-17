@@ -389,13 +389,6 @@ tr:hover {
     padding: 0.8rem;
     border-radius: 6px;
     border: 1px solid var(--gray-200);
-    position: sticky;
-    top: 2rem;
-    height: fit-content;
-    max-height: calc(100vh - 4rem);
-    overflow-y: auto;
-    scrollbar-width: thin;
-    scrollbar-color: var(--gray-200) transparent;
 }
 
 .sidebar__text {
