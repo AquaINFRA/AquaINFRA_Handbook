@@ -383,8 +383,13 @@
     border-bottom: none;
     padding-bottom: 0;
     margin-bottom: 6px;
+       color: #eaf2fc;
 }
 
+
+.hero-section h1.hero-title::before {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.22));
+}
 .hero-wave {
     height: 30px;
     margin: 0 0 18px;
