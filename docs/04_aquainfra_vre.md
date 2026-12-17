@@ -57,5 +57,3 @@ Watch how the VRE handles data ingestion, workflow execution, and dataset visual
     </table>
 </div>
 
-> [!TIP]
-> **Reproducibility**: Every action is automatically recorded in your History panel, allowing you to export your entire analysis as a reusable `.ga` workflow file.
