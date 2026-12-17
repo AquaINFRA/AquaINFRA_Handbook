@@ -16,9 +16,6 @@ The **AquaINFRA project** (January 2023 to December 2026) develops a virtual env
 
 Our mission is to help scientists restore healthy oceans, seas, and inland waters by bridging isolated research infrastructures and administrative borders.
 
-> [!IMPORTANT]
-> **Official Project Site**: For news and governance updates, visit the [AquaINFRA Project Website](https://aquainfra.eu).
-
 ---
 
 ## Video Tutorial: Getting Started
