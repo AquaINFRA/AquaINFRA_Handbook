@@ -364,7 +364,7 @@
 /* Hero Section (Homepage) - Matching aquainfra.eu/training */
 .hero-section {
     background: linear-gradient(135deg, rgb(0, 51, 102), rgb(0, 102, 204));
-    padding: 64px 32px;
+    padding: 32px 32px;
     border-radius: 8px;
     text-align: center;
     color: white;
