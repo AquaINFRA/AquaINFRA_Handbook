@@ -102,8 +102,14 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    function activateUseCase(id) {
-        if (activeId === id) return;
+       function activateUseCase(id) {
+        if (activeId === id) {
+            // Re-open if Leaflet's own tap toggle (or the close button) closed it
+            if (markersMap[id] && !markersMap[id].isPopupOpen()) {
+                markersMap[id].openPopup();
+            }
+            return;
+        }
         
         // Deactivate previous
         if (activeId && markersMap[activeId]) {
